@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming World</title>
+    <link rel="stylesheet" href="suleman.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="suleman.html">🎮 GAMING WORLD</a>
+    <nav>
+        <a href="suleman.html">Home</a>
+        <a href="#games">Games</a>
+        <a href="#profile">Profile</a>
+        <a href="#account">Account</a>
+    </nav>
+</header>
+
+<section class="wallet">
+    <h2>MY WALLET</h2>
+    <p>Available Demo Coins</p>
+    <h1 id="wallet-balance">1000</h1>
+    <span>🪙 Demo Coins</span>
+</section>
+
+<section class="hero">
+    <h1>WELCOME TO <span>GAMING WORLD</span></h1>
+    <p>Discover exciting games and enjoy unlimited entertainment.</p>
+    <a href="#games" class="play-btn">EXPLORE GAMES</a>
+</section>
+
+<section class="games" id="games">
+    <h2>POPULAR GAMES</h2>
+
+    <div class="game-container">
+
+        <div class="game-card">
+            <div class="game-icon">🎡</div>
+            <h3>Lucky Spin</h3>
+            <p>Spin the wheel and win demo coins.</p>
+            <a href="lucky-spin.html" class="play-btn">PLAY NOW</a>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🃏</div>
+            <h3>Card Master</h3>
+            <p>Pick a card and test your luck.</p>
+            <a href="card-master.html" class="play-btn">PLAY NOW</a>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🎯</div>
+            <h3>Target Challenge</h3>
+            <p>Hit the target and earn coins.</p>
+            <a href="target-challenge.html" class="play-btn">PLAY NOW</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="daily-bonus panel">
+    <h2>🎁 DAILY BONUS</h2>
+    <p>Collect your free 100 coins every day!</p>
+    <button onclick="claimBonus()">CLAIM BONUS</button>
+    <h3 id="bonus-message"></h3>
+</section>
+
+<section class="daily-streak panel">
+    <h2>🔥 DAILY STREAK</h2>
+    <p id="streak-count">Your Streak: 0 Days</p>
+    <button onclick="claimStreak()">CLAIM STREAK REWARD</button>
+    <h3 id="streak-message"></h3>
+</section>
+
+<section class="leaderboard panel">
+    <h2>🏆 TOP PLAYERS</h2>
+    <div class="leaderboard-box"></div>
+</section>
+
+<section class="profile panel" id="profile">
+    <h2>👤 PLAYER PROFILE</h2>
+    <input type="text" id="player-name" placeholder="Enter Your Name">
+    <button onclick="saveProfile()">SAVE PROFILE</button>
+    <h3 id="profile-message">Welcome, Player!</h3>
+</section>
+
+<section class="account panel" id="account">
+    <h2>🔐 PLAYER ACCOUNT</h2>
+
+    <input type="text" id="account-name" placeholder="Enter Your Name">
+    <input type="email" id="account-email" placeholder="Enter Your Email">
+    <input type="password" id="account-password" placeholder="Create Password">
+
+    <div class="account-buttons">
+        <button onclick="registerUser()">REGISTER</button>
+        <button onclick="loginUser()">LOGIN</button>
+        <button id="logout-btn" onclick="logoutUser()" hidden>LOGOUT</button>
+    </div>
+
+    <h3 id="account-message">Create Your Account</h3>
+</section>
+
+<footer>
+    <p>© 2026 Gaming World | Entertainment Only</p>
+</footer>
+
+</body>
+</html>
+

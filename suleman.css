@@ -1,0 +1,171 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html { scroll-behavior: smooth; }
+body {
+  min-height: 100vh;
+  background: #0b0b14;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 7%;
+  background: #151522;
+  flex-wrap: wrap;
+}
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 800;
+}
+.logo span, .hero span { color: #f5c542; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a { color: white; text-decoration: none; }
+nav a:hover { color: #f5c542; }
+button, .play-btn {
+  display: inline-block;
+  background: #f5c542;
+  color: #111;
+  border: 0;
+  padding: 12px 22px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+button:hover, .play-btn:hover { background: #ffdb65; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+.wallet {
+  text-align: center;
+  background: #191927;
+  border: 1px solid #f5c542;
+  border-radius: 12px;
+  width: min(300px, 90%);
+  margin: 30px auto;
+  padding: 22px;
+}
+.wallet h2, .wallet h1 { color: #f5c542; }
+.wallet p { color: #ccc; margin: 10px 0; }
+.wallet h1 { font-size: 38px; margin: 10px 0; }
+.compact-wallet { margin: 20px auto; }
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #171727, #25203b);
+}
+.hero h1 { font-size: clamp(30px, 5vw, 44px); margin-bottom: 20px; }
+.hero p { color: #ccc; margin-bottom: 30px; }
+.games { padding: 60px 7%; text-align: center; }
+.games > h2, .panel h2 { color: #f5c542; margin-bottom: 28px; }
+.game-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.game-card {
+  background: #191927;
+  padding: 30px;
+  width: min(280px, 100%);
+  border: 1px solid #393344;
+  border-radius: 12px;
+}
+.game-icon { font-size: 48px; margin-bottom: 15px; }
+.game-card h3 { margin-bottom: 12px; }
+.game-card p { color: #bbb; line-height: 1.5; margin-bottom: 22px; }
+.panel {
+  text-align: center;
+  background: #191927;
+  border: 1px solid #f5c542;
+  border-radius: 12px;
+  width: min(800px, 92%);
+  margin: 28px auto;
+  padding: 28px;
+}
+.panel p { color: #ddd; margin: 12px 0 18px; }
+.panel input {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin: 12px 0;
+  border-radius: 6px;
+  border: 1px solid #f5c542;
+  background: #0b0b14;
+  color: white;
+  font-size: 15px;
+}
+.message { color: #f5c542; margin-top: 16px; }
+.account-buttons { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+#logout-btn[hidden] { display: none; }
+.leaderboard-box p {
+  background: #252535;
+  color: white;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  font-size: 18px;
+}
+.small-note { color: #999 !important; font-size: 12px; }
+.game-page { padding: 20px; }
+.game-panel {
+  width: min(600px, 95%);
+  margin: 20px auto 60px;
+  padding: 38px 22px;
+  background: #151515;
+  border: 2px solid gold;
+  border-radius: 20px;
+  text-align: center;
+}
+.game-panel h2 { color: gold; font-size: 30px; margin-bottom: 22px; }
+.game-panel p { color: #ddd; margin: 16px 0; }
+.spin-wheel {
+  width: 180px;
+  height: 180px;
+  border: 8px solid gold;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff9800, #ffcc00);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 65px;
+  margin: 30px auto;
+}
+.spin-animation { animation: spin 2s ease-out; }
+@keyframes spin { from { transform: rotate(0); } to { transform: rotate(1440deg); } }
+.playing-card {
+  width: 145px;
+  height: 190px;
+  margin: 25px auto;
+  border-radius: 14px;
+  background: #f8f4e9;
+  color: #b51f36;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 38px;
+  font-weight: bold;
+  border: 5px solid #d5b85a;
+}
+.target-icon { font-size: 110px; margin: 25px auto; }
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #151522;
+  color: #aaa;
+  margin-top: 40px;
+}
+@media (max-width: 650px) {
+  .site-header { justify-content: center; text-align: center; }
+  nav { justify-content: center; }
+  .hero { padding: 70px 18px; }
+  .panel { padding: 22px 16px; }
+}
